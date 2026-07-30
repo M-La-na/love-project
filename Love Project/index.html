@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Для тебя ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <audio
+    id="backgroundMusic"
+    loop
+    preload="auto"
+>
+    <source
+        src="music/Потанцуй со мной.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+
+
+<!-- ⭐ Мерцающие звёзды -->
+
+<div id="stars"></div>
+
+
+<!-- 🌌 ГЛАВНАЯ СТРАНИЦА -->
+
+<div class="container" id="mainScreen">
+
+    <h1>
+        Для моего любимого ❤️‍🔥
+    </h1>
+
+    <p>
+        Я приготовила для тебя мини-призент...
+    </p>
+
+
+    <div id="buttonBox">
+
+        <button id="giftButton">
+            🥰 Открыть
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- 🎁 СТРАНИЦА ПОДАРКОВ -->
+
+<div id="giftsScreen">
+
+    <h1>
+        Чуть-чуть воспоминаний..😏🥰
+    </h1>
+
+
+    <div class="gifts">
+
+
+        <!-- 🎁 ПОДАРОК 1 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                 <div class="photo-text">
+        Твоя первая касичка для меня💕
+    </div>
+
+               <img src="photos/1.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 2 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+          
+                <div class="photo-text">
+        Наш обмен одеждой🥰
+    </div>
+
+                <img src="photos/2.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 3 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-text">
+        Моя любовь🥹
+    </div>
+
+
+                
+               <img src="photos/3.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 4 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-text">
+        Мы в кафешке☕️
+    </div>
+
+
+               <img src="photos/5.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 5 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-text">
+        ❤️‍🔥Наш день😭
+    </div>
+
+                <img src="photos/4.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 6 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                 <div class="photo-text">
+        Тону в твоих глазках🥰
+    </div>
+
+                <img src="photos/6.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 7 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-text">
+        Наша прогулка☺️
+    </div>
+
+                <img src="photos/7.jpg" alt="Наше фото 1">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 🎁 ПОДАРОК 8 -->
+
+        <div class="gift" onclick="openGift(this)">
+
+            <div class="particles"></div>
+
+            <div class="gift-box">
+
+                <div class="box-back"></div>
+
+                <div class="ribbon vertical"></div>
+
+                <div class="ribbon horizontal"></div>
+
+                <div class="box-front"></div>
+
+                <div class="lid"></div>
+
+            </div>
+
+            <div class="photo">
+
+                <div class="photo-text">
+        Мыыы☺️💘
+    </div>
+
+                <img src="photos/8.jpg" alt="Наше фото 8">
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+<!-- 💕 Кнопка после всех подарков -->
+<button id="nextButton">
+    Идём дальше))😏
+</button>
+
+<!-- 💜 ТРЕТЬЯ СТРАНИЦА -->
+
+<!-- 💜 ТРЕТЬЯ СТРАНИЦА -->
+
+<div id="loveScreen">
+
+    <div class="love-content">
+
+        <!-- Фото слева -->
+
+        <div class="love-photo left-photo">
+
+            <img
+            src="photos/мой.jpg"
+            alt="Мой любимый">
+
+        </div>
+
+
+        <!-- Главная фраза -->
+
+        <div class="love-title">
+
+            ТЫ У МЕНЯ<br>
+
+            <span>САМЫЙ ЛУЧШИЙ ❤️</span>
+
+        </div>
+
+
+        <!-- Фото справа -->
+
+        <div class="love-photo right-photo">
+
+            <img
+            src="photos/Мой1.jpg"
+            alt="Мой любимый">
+
+        </div>
+
+    </div>
+
+
+    <!-- 💕 Кнопка продолжения -->
+
+    <button id="loveNextButton">
+
+        Продолжаем🥰
+
+    </button>
+
+</div>
+
+<!-- 💌 ЧЕТВЁРТАЯ СТРАНИЦА — ПИСЬМО -->
+
+<div id="letterScreen">
+
+    <!-- Закрытый конверт -->
+
+    <div id="letterEnvelope">
+
+        <div class="envelope-heart">
+            ❤️
+        </div>
+
+        <div class="envelope-title">
+            Для моего солнышка ☀️
+        </div>
+
+        <div class="envelope-hint">
+            Нажми, чтобы открыть 💌
+        </div>
+
+    </div>
+
+
+    <!-- Белый лист с письмом -->
+
+    <div id="letterPaper">
+
+        <h2 id="letterHeading"></h2>
+
+        <div id="letterText"></div>
+
+        <button id="puzzleNextButton">
+    Нажми🧩🥹
+</button>
+
+    </div>
+
+</div>
+<!-- 🧩 ПЯТАЯ СТРАНИЦА — НАШ ПАЗЛ -->
+
+<div id="puzzleScreen">
+
+    <h1>
+        Мини-игра для тебя 🥹❤️‍🔥
+    </h1>
+
+    <p>
+        Каждая частичка — это кусочек нашей истории 💜
+    </p>
+
+
+    <div class="puzzle-box">
+
+        <iframe
+            src="https://www.jigsawplanet.com/?rc=play&amp;pid=323f6276dc78&amp;view=iframe"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+
+    <!-- ❤️ ОДНА КНОПКА ПЕРЕХОДА -->
+
+    <button id="timerNextButton">
+
+        Закончил? Нажимай сюда 🥹❤️‍🔥
+
+    </button>
+
+</div>
+
+<!-- ⏳ ШЕСТАЯ СТРАНИЦА — НАШЕ ВРЕМЯ -->
+
+<div id="timerScreen">
+
+    <div class="timer-content">
+
+        <div class="timer-heart">
+
+            ❤️‍🔥
+
+        </div>
+
+
+        <h1>
+
+            Мы вместе уже… 🥹
+
+        </h1>
+
+
+        <p class="timer-subtitle">
+
+            С 08.07.2025 наша история
+            становится всё прекраснее ❤️
+
+        </p>
+
+
+        <div class="love-timer">
+
+
+            <div class="time-card">
+
+                <span id="years">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    год
+
+                </small>
+
+            </div>
+
+
+            <div class="time-card">
+
+                <span id="months">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    месяцев
+
+                </small>
+
+            </div>
+
+
+            <div class="time-card">
+
+                <span id="days">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    дней
+
+                </small>
+
+            </div>
+
+
+            <div class="time-card">
+
+                <span id="hours">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    часов
+
+                </small>
+
+            </div>
+
+
+            <div class="time-card">
+
+                <span id="minutes">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    минут
+
+                </small>
+
+            </div>
+
+
+            <div class="time-card">
+
+                <span id="seconds">
+
+                    0
+
+                </span>
+
+                <small>
+
+                    секунд
+
+                </small>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="timer-message">
+
+            И с каждой секундой
+            я люблю тебя всё сильнее… 🥹❤️‍🔥
+
+        </div>
+
+
+        <div class="timer-bottom">
+
+            Это только начало
+            нашей бесконечной истории 💞
+        
+        </div>
+
+            <button id="starPhotoNextButton">
+
+    А теперь...✨🥹
+
+</button>
+
+
+
+    </div>
+
+</div>
+
+<!-- ⭐ СЕДЬМАЯ И ПОСЛЕДНЯЯ СТРАНИЦА -->
+
+<div id="starPhotoScreen">
+
+    <div class="final-content">
+
+        <!-- Фото из мерцающих точек — СЛЕВА -->
+
+        <div class="star-photo-frame">
+
+            <canvas id="starPhotoCanvas"></canvas>
+
+        </div>
+
+
+        <!-- Текст — СПРАВА -->
+
+        <div class="final-message">
+
+            <h1>
+                Смотри… 🥹✨
+            </h1>
+
+            <p class="final-subtitle">
+
+                Даже среди миллионов звёзд<br>
+
+                я всегда найду тебя ❤️
+
+            </p>
+
+
+            <div class="message-line">
+
+                Даже когда между нами<br>
+
+                много километров…
+
+            </div>
+
+
+            <div class="message-line">
+
+                Моё сердце всё равно всегда<br>
+
+                рядом с тобой ❤️‍🔥
+
+            </div>
+
+
+            <div class="final-love">
+
+                Я люблю тебя безумно сильно,<br>
+
+                мой мальчик 🥹❤️
+
+            </div>
+
+
+            <div class="final-heart">
+
+                ❤️‍🔥
+
+            </div>
+            <button id="finalLoveButton">
+
+    Нажми 🥹❤️‍🔥
+
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ❤️ ВОСЬМАЯ И ПОСЛЕДНЯЯ СТРАНИЦА -->
+
+<div id="loveFinalScreen">
+
+    <div class="love-final-glow"></div>
+
+    <div class="love-final-content">
+
+        <div class="love-final-small">
+            И напоследок… 🥹
+        </div>
+
+        <div class="love-final-word">
+
+            ЛЮБЛЮ ТЕБЯ 
+
+        </div>
+
+        <div class="love-final-heart">
+
+            ❤️‍🔥
+
+        </div>
+
+        <div class="love-final-text">
+
+            Каждый день. Каждую ночь. Всегда. 🥹❤️
+
+        </div>
+
+        <button id="restartButton">
+    🔄 На начало)
+</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
